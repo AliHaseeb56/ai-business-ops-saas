@@ -1,0 +1,6 @@
+@CompanyOpsAssistant.Api_HostAddress = http://localhost:5076
+
+GET {{CompanyOpsAssistant.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

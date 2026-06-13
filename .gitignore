@@ -1,0 +1,41 @@
+# ==========================================
+# Root .gitignore for Enterprise Monorepo
+# ==========================================
+
+# --- .NET Core / C# Ignores ---
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Log]s/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# --- Node / Next.js Ignores ---
+node_modules/
+.next/
+out/
+dist/
+.env.local
+.env.production
+.env.development.local
+.env.local.php
+.env.directory
+
+# --- Operating System Ignores ---
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+*.Development.json
+.env.local
+
+*.Development.json
+.env.local
+
+*.Development.json
+.env.local
